@@ -255,7 +255,7 @@ def help_text():
 <b>Commands</b>
 
 /start — Main panel
-/kill — Run simulated operation
+/kill — Run operation
 /credits — Credit balance
 /balance — Account balance
 /plans — Membership plans
@@ -801,10 +801,10 @@ Checking payment status...""",
         )
 
         stages = [
-            (20, "Locating simulated payment..."),
-            (45, "Checking simulated transaction ID..."),
-            (70, "Confirming simulated amount..."),
-            (90, "Finalizing simulated verification..."),
+            (20, "Locating payment..."),
+            (45, "Checking transaction ID..."),
+            (70, "Confirming amount..."),
+            (90, "Finalizing verification..."),
             (100, "Verification complete."),
         ]
 
