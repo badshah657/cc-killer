@@ -14,7 +14,7 @@ from telegram.ext import (
 )
 
 BOT_NAME = "FDexeCCkiller"
-STARTING_CREDITS = 50
+STARTING_CREDITS = 0
 DEMO_USD_TO_INR = 96
 DB_PATH = "fdexecckiller.db"  # Fixed nstration rate; not a live FX quote.
 
